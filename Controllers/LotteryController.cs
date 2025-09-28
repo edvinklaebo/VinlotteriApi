@@ -58,7 +58,7 @@ public class LotteryController : ControllerBase
     [HttpPost("draw")]
     public IActionResult DrawWinners([FromBody] DrawRequest request)
     {
-        var winners = this.lotteryService.DrawWinners(request.Count, request.SkipReserved);
+        var winners = this.lotteryService.DrawWinners(request.Count, request.DrawFromReserved);
         return Ok(winners);
     }
 }

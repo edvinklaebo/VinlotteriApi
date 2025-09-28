@@ -11,8 +11,8 @@ public record BuyRequest(string? BuyerName, List<int>? TicketNumbers);
 /// Request to draw lottery winners
 /// </summary>
 /// <param name="Count">Number of winners to draw (default: 1)</param>
-/// <param name="SkipReserved">Whether to skip reserved tickets (default: true)</param>
-public record DrawRequest(int Count = 1, bool SkipReserved = true);
+/// <param name="DrawFromReserved">Whether to skip reserved tickets (default: true)</param>
+public record DrawRequest(int Count = 1, bool DrawFromReserved = true);
 
 /// <summary>
 /// Result of a ticket purchase operation
